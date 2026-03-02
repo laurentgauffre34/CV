@@ -117,20 +117,21 @@ color: #0056ff;
 @media (max-width:1199px) {
     nav .links {
         position: fixed;
-        top: -1300px;
+        top: -700px;
         left: 0;
         width: 100%;
+        margin-left: 20px;
         background-color: #f9f9fb;
         display: flex;
         flex-direction: column;
-        justify-content: center;
-        height: 100vh;
-        align-items: center;
+        justify-content: left;
+        height: 450px;
+        align-items: flex-start;
         transition: 0.8s;
         z-index: 100;
     }
     nav .links a {
-        margin-top: 30px;
+        margin-top: 20px;
         font-size: 24px;
         text-decoration: none;
         color: #222;
