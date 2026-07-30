@@ -144,8 +144,8 @@ color: #0056ff;
     }
     nav #bar {
         position: fixed;
-        top: 30px;
-        right: 30px;
+        top: 10px;
+        right: 10px;
         display: block;
         color: #333;
         font-size: 40px;
