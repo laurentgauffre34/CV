@@ -144,8 +144,8 @@ color: #0056ff;
     }
     nav #bar {
         position: fixed;
-        top: 10px;
-        right: 10px;
+        top: 30px;
+        right: 30px;
         display: block;
         color: #333;
         font-size: 40px;
@@ -174,22 +174,27 @@ color: #0056ff;
 @media (max-width:700px) {
     h1 {
         font-size: 22px;
+        padding: 15px;
     }
     p, li {
         font-size: 16px;
+        padding: 15px;
     }
     img {
         width: 180px;
         height: 180px;
+        padding: 15px;
     }
     section, header, #socials {
         margin: 30px;
+        padding: 15px;
     }
     #socials i {
         font-size: 25px;
         color: #0056ff;
         transition: 0.4s;
         margin: 10px;
+        padding: 15px;
     }
 
     #socials i:hover {
