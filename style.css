@@ -120,7 +120,7 @@ color: #0056ff;
         top: -700px;
         left: 0;
         width: 100%;
-        background-color: lightsalmon;
+        background-color: rgb(81, 97, 178);
         display: flex;
         flex-direction: column;
         justify-content: left;
@@ -133,7 +133,7 @@ color: #0056ff;
         margin-left: 20px;
         font-size: 24px;
         text-decoration: none;
-        color: #222;
+        color: #fff;
         z-index: 100;
     }
     img {
